@@ -254,5 +254,20 @@
   "result": "missed",
   "tp1_hit": false,
   "closed": "2026-11-25T06:53:52.770311+00:00"
+ },
+ {
+  "id": "smc|BTCUSD|SELL|2026-11-28 16:45:00+00:00|2026-11-28 17:45:00+00:00",
+  "strategy": "smc",
+  "symbol": "BTCUSD",
+  "side": "SELL",
+  "entry": 59488.350234375,
+  "sl": 59643.68956473214,
+  "tp1": null,
+  "tp2": 59119.078125,
+  "rr": 2.3771964802861048,
+  "created": "2026-11-29T01:20:54.927007+00:00",
+  "status": "pending",
+  "result": null,
+  "tp1_hit": false
  }
 ]
