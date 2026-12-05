@@ -282,8 +282,9 @@
   "tp2": 48818.87890625,
   "rr": 2.374582044444149,
   "created": "2026-12-04T19:26:30.252690+00:00",
-  "status": "pending",
-  "result": null,
-  "tp1_hit": false
+  "status": "closed",
+  "result": "missed",
+  "tp1_hit": false,
+  "closed": "2026-12-05T01:57:35.062899+00:00"
  }
 ]
