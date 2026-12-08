@@ -286,5 +286,20 @@
   "result": "missed",
   "tp1_hit": false,
   "closed": "2026-12-05T01:57:35.062899+00:00"
+ },
+ {
+  "id": "smc|XAUUSD|BUY|2026-12-08 13:15:00+00:00|2026-12-08 14:15:00+00:00",
+  "strategy": "smc",
+  "symbol": "XAUUSD",
+  "side": "BUY",
+  "entry": 3794.492014160156,
+  "sl": 3780.699285016741,
+  "tp1": null,
+  "tp2": 3826.300048828125,
+  "rr": 2.306145095523416,
+  "created": "2026-12-08T15:40:36.237423+00:00",
+  "status": "pending",
+  "result": null,
+  "tp1_hit": false
  }
 ]
